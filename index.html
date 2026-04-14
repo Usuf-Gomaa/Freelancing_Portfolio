@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>Usuf Gomaa | Software Engineer & AI Developer</title>
+    <meta name="description"
+        content="Usuf Gomaa - Software Engineer specializing in AI, Machine Learning, Deep Learning, and Full-Stack Web Development. Building intelligent solutions through code.">
+    <meta name="keywords"
+        content="Software Engineer, AI Developer, Machine Learning, Deep Learning, React Developer, Python Developer, Web Development, Usuf Gomaa">
+    <meta name="author" content="Usuf Gomaa">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://usufgomaa.com">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Usuf Gomaa | Software Engineer & AI Developer">
+    <meta property="og:description" content="Building intelligent solutions through code and AI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://usufgomaa.com">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ar_EG">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Usuf Gomaa | Software Engineer">
+    <meta name="twitter:description" content="Building intelligent solutions through code and AI.">
+    <meta name="twitter:image" content="images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&family=Fira+Code:wght@400;500;600&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Usuf Gomaa",
+        "jobTitle": "Software Engineer",
+        "description": "Software Engineer specializing in AI, ML, and Web Development",
+        "url": "https://usufgomaa.com",
+        "sameAs": [
+            "https://github.com/usufgomaa",
+            "https://linkedin.com/in/usufgomaa"
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-code">
+                <span class="loader-bracket">&lt;</span>
+                <span class="loader-text">UG</span>
+                <span class="loader-bracket">/&gt;</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Home">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">UG</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active" data-i18n="nav_home">Home</a>
+                <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="#education" class="nav-link" data-i18n="nav_education">Education</a>
+                <a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a>
+                <a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a>
+                <a href="#services" class="nav-link" data-i18n="nav_services">Services</a>
+                <a href="#projects" class="nav-link" data-i18n="nav_projects">Projects</a>
+                <a href="#achievements" class="nav-link" data-i18n="nav_achievements">Achievements</a>
+                <a href="#testimonials" class="nav-link" data-i18n="nav_testimonials">Testimonials</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span id="langText">AR</span>
+                </button>
+                <button class="nav-hamburger" id="navToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== SCROLL PROGRESS ========== -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ========== HERO / COVER ========== -->
+    <section class="hero" id="hero">
+        <!-- Tech Background -->
+        <canvas class="hero-canvas" id="techCanvas"></canvas>
+        <div class="tech-grid-bg"></div>
+        <div class="floating-tech-icons">
+            <span class="float-icon" style="--delay: 0s; --x: 10%; --y: 20%;"><i class="fab fa-python"></i></span>
+            <span class="float-icon" style="--delay: 2s; --x: 85%; --y: 15%;"><i class="fab fa-react"></i></span>
+            <span class="float-icon" style="--delay: 4s; --x: 70%; --y: 75%;"><i class="fab fa-js-square"></i></span>
+            <span class="float-icon" style="--delay: 1s; --x: 15%; --y: 70%;"><i class="fas fa-brain"></i></span>
+            <span class="float-icon" style="--delay: 3s; --x: 50%; --y: 10%;"><i class="fas fa-microchip"></i></span>
+            <span class="float-icon" style="--delay: 5s; --x: 90%; --y: 50%;"><i class="fas fa-database"></i></span>
+            <span class="float-icon" style="--delay: 2.5s; --x: 30%; --y: 85%;"><i class="fab fa-git-alt"></i></span>
+            <span class="float-icon" style="--delay: 1.5s; --x: 60%; --y: 40%;"><i class="fas fa-robot"></i></span>
+            <span class="float-icon" style="--delay: 3.5s; --x: 40%; --y: 55%;"><i class="fas fa-code"></i></span>
+            <span class="float-icon" style="--delay: 4.5s; --x: 75%; --y: 30%;"><i class="fab fa-html5"></i></span>
+        </div>
+        <div class="hero-code-rain" id="codeRain"></div>
+        <div class="hero-gradient-overlay"></div>
+
+        <div class="container hero-content">
+            <div class="hero-text" data-animate="fade-right">
+                <div class="hero-terminal-tag">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                    <span class="terminal-text">~/usuf-gomaa</span>
+                </div>
+                <p class="hero-greeting" data-i18n="hero_greeting">Hello, I'm</p>
+                <h1 class="hero-name">
+                    <span class="name-line">Usuf</span>
+                    <span class="name-line accent">Gomaa</span>
+                </h1>
+                <!-- استبدل الجزء ده في الـ hero -->
+                <div class="hero-role-wrapper">
+                    <span class="hero-role-line" id="typedLine"></span>
+                    <span class="typed-cursor">|</span>
+                </div>
+                <p class="hero-quote">
+                    <span class="quote-bracket">{</span>
+                    <span data-i18n="hero_quote">I don't just write code — I engineer intelligent experiences where
+                        creativity meets artificial intelligence.</span>
+                    <span class="quote-bracket">}</span>
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span data-i18n="hero_cta_contact">Get In Touch</span>
+                    </a>
+                    <a href="#projects" class="btn btn-outline">
+                        <i class="fas fa-code-branch"></i>
+                        <span data-i18n="hero_cta_work">View My Work</span>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/Usuf-Gomaa" class="social-link" aria-label="GitHub" target="_blank"
+                        rel="noopener"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/yousef-gomaa-software-engineer/" class="social-link"
+                        aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/201030063420" class="social-link" aria-label="WhatsApp" target="_blank"
+                        rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image" data-animate="fade-left">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-border"></div>
+                    <img src="./images/KLO.jpeg" alt="Usuf Gomaa - Software Engineer" class="hero-img" loading="eager">
+                </div>
+                <!-- حط ده -->
+                <span class="hero-role-line" id="typedLine"></span>
+                <!-- Code Snippet تحت الصورة -->
+                <div class="hero-code-snippet">
+                    <code>
+            <span class="code-keyword">class</span> <span class="code-class">Developer</span> {<br>
+            &nbsp;&nbsp;<span class="code-key">name</span>: <span class="code-string">"Usuf"</span><br>
+            &nbsp;&nbsp;<span class="code-key">role</span>: <span class="code-string">"SE"</span><br>
+            &nbsp;&nbsp;<span class="code-key">ai</span>: <span class="code-bool">true</span><br>
+            }
+        </code>
+                </div>
+
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span data-i18n="hero_badge">Available for work</span>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+                <div class="scroll-line">
+                    <div class="scroll-dot"></div>
+                </div>
+                <span data-i18n="hero_scroll">Scroll Down</span>
+            </a>
+    </section>
+
+    <!-- ========== ABOUT / STORY ========== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="about_tag">Get To Know Me</span>
+                <h2 class="section-title" data-i18n="about_title">Story Behind Me</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image" data-animate="fade-right">
+                    <div class="about-image-wrapper">
+                        <img src='images/jj.jpg' alt="About Usuf Gomaa" loading="lazy">
+                        <div class="about-image-overlay"></div>
+                        <div class="about-exp-badge">
+                            <span class="exp-number">4+</span>
+                            <span class="exp-text" data-i18n="about_exp">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-animate="fade-left">
+                    <h3 class="about-subtitle" data-i18n="about_subtitle">Software Engineer & AI Enthusiast</h3>
+                    <p class="about-text" data-i18n="about_text">
+                        <!-- ضيف النص بتاعك هنا -->
+                        Automating Execution.. Empowering Strategy. My programming journey began alongside my
+                        Mechatronics engineering path,
+                        where I mastered bridging the gap between hardware (Embedded/IoT) and software (AI/Web) to
+                        engineer efficiency,
+                        not just code. Having collaborated with prestigious entities like the Egyptian Ministry of
+                        Communications and major clients across the UAE, KSA, and Oman,
+                        I’ve seen how "operational drain" can stifle growth. As a freelancer
+                        , I leverage my expertise in AI Workflows and n8n automation to transform your manual burdens
+                        into intelligent,
+                        autonomous systems—ensuring that every technical solution I build is rooted in profitability and
+                        tailored to your unique business identity.
+                    </p>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span data-i18n="about_location">UAE</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>usuf.gomaa@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span data-i18n="about_degree">Engineering Student</span>
+                        </div>
+                    </div>
+                    <a href="https://docs.google.com/document/d/14Z0ZAV8Ly2xriMWlFb0nHxvRRFFNePNTC5otgby6-V8/edit?usp=sharing"
+                        class="btn btn-primary" target="_blank" rel="noopener">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="about_resume">Download CV</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="edu_tag">My Academic Journey</span>
+                <h2 class="section-title" data-i18n="edu_title">Education</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="timeline">
+                <!-- Education 1: كلية الهندسة -->
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-dot">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="edu_1_date">2021 - 2026</span>
+                        </div>
+                        <h3 class="timeline-title" data-i18n="edu_1_title">Faculty of Engineering</h3>
+                        <p class="timeline-institution" data-i18n="edu_1_inst">Mansoura University</p>
+                        <p class="timeline-desc" data-i18n="edu_1_desc">Mechatronics Engineering</p>
+
+                        <div class="timeline-achievements">
+                            <h4 class="timeline-ach-title">
+                                <i class="fas fa-star"></i>
+                                <span data-i18n="edu_highlights">Key Highlights</span>
+                            </h4>
+                            <ul class="timeline-ach-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_1_ach_1">Graduation Project: (Smart AI & IoT Aquaponic System)
+                                        — Excellent</span>
+                                </li>
+                            </ul>
+                            <div class="timeline-badges">
+                                <span class="t-badge excellence">
+                                    <i class="fas fa-award"></i>
+                                    <span data-i18n="edu_1_badge_1">Excellent</span>
+                                </span>
+                                <span class="t-badge gpa">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>GPA 3.8</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 2: الثانوية العامة -->
+                <div class="timeline-item" data-animate="fade-up" data-delay="100">
+                    <div class="timeline-dot">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="edu_2_date">2021</span>
+                        </div>
+                        <h3 class="timeline-title" data-i18n="edu_2_title">General Secondary Education</h3>
+                        <p class="timeline-institution" data-i18n="edu_2_inst">Hamza Bin Abdulmotalab Secondary School
+                        </p>
+
+                        <div class="timeline-achievements">
+                            <h4 class="timeline-ach-title">
+                                <i class="fas fa-star"></i>
+                                <span data-i18n="edu_highlights">Key Highlights</span>
+                            </h4>
+                            <ul class="timeline-ach-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_2_ach_1">Recognized as a UAE high school national topper,
+                                        honored with the UAE Golden Visa in recognition of academic excellence.</span>
+                                </li>
+                            </ul>
+                            <div class="timeline-badges">
+                                <span class="t-badge score">
+                                    <i class="fas fa-percentage"></i>
+                                    <span>98.5%</span>
+                                </span>
+                                <span class="t-badge excellence">
+                                    <i class="fas fa-passport"></i>
+                                    <span data-i18n="edu_2_badge_1">Golden Visa</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 3: DEPI React -->
+                <div class="timeline-item" data-animate="fade-up" data-delay="200">
+                    <div class="timeline-dot">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="edu_3_date">Jun 2025 - Dec 2025</span>
+                        </div>
+                        <h3 class="timeline-title" data-i18n="edu_3_title">DEPI - React Development</h3>
+                        <p class="timeline-institution" data-i18n="edu_3_inst">Digital Egypt Pioneers Initiative</p>
+
+                        <div class="timeline-achievements">
+                            <h4 class="timeline-ach-title">
+                                <i class="fas fa-star"></i>
+                                <span data-i18n="edu_highlights">Key Highlights</span>
+                            </h4>
+                            <ul class="timeline-ach-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_3_ach_1">Successfully generated \$300+ in revenue during the
+                                        freelancing phase of the initiative.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_3_ach_2">Developed a Full-Stack E-commerce platform that was
+                                        awarded Best Project at Harvest Company.</span>
+                                </li>
+                            </ul>
+                            <div class="timeline-badges">
+                                <span class="t-badge cert">
+                                    <i class="fas fa-certificate"></i>
+                                    <span data-i18n="edu_badge_certified">Certified</span>
+                                </span>
+                                <span class="t-badge projects">
+                                    <i class="fas fa-code-branch"></i>
+                                    <span data-i18n="edu_3_badge_1">7+ Projects</span>
+                                </span>
+                                <span class="t-badge score">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    <span>300+</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 4: NTI AI -->
+                <div class="timeline-item" data-animate="fade-up" data-delay="300">
+                    <div class="timeline-dot">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="edu_4_date">Jul 2025 - Aug 2025</span>
+                        </div>
+                        <h3 class="timeline-title" data-i18n="edu_4_title">NTI - Artificial Intelligence</h3>
+                        <p class="timeline-institution" data-i18n="edu_4_inst">National Telecommunication Institute</p>
+                        <p class="timeline-desc" data-i18n="edu_4_desc">HCIA-AI</p>
+
+                        <div class="timeline-achievements">
+                            <h4 class="timeline-ach-title">
+                                <i class="fas fa-star"></i>
+                                <span data-i18n="edu_highlights">Key Highlights</span>
+                            </h4>
+                            <ul class="timeline-ach-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_4_ach_1">Ranked among the top trainees and officially nominated
+                                        for the Huawei International Certification Exam.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_4_ach_2">Engineered a premier Computer Vision Classification
+                                        project with custom end-to-end data collection and model development.</span>
+                                </li>
+                            </ul>
+                            <div class="timeline-badges">
+                                <span class="t-badge ai">
+                                    <i class="fas fa-robot"></i>
+                                    <span data-i18n="edu_4_badge_1">AI Specialist</span>
+                                </span>
+                                <span class="t-badge excellence">
+                                    <i class="fas fa-award"></i>
+                                    <span data-i18n="edu_badge_excellent">Excellent</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 5: ITI Embedded -->
+                <div class="timeline-item" data-animate="fade-up" data-delay="400">
+                    <div class="timeline-dot">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="edu_5_date">Aug 2023 - Sep 2023</span>
+                        </div>
+                        <h3 class="timeline-title" data-i18n="edu_5_title">ITI - Embedded Systems</h3>
+                        <p class="timeline-institution" data-i18n="edu_5_inst">Information Technology Institute</p>
+
+                        <div class="timeline-achievements">
+                            <h4 class="timeline-ach-title">
+                                <i class="fas fa-star"></i>
+                                <span data-i18n="edu_highlights">Key Highlights</span>
+                            </h4>
+                            <ul class="timeline-ach-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span data-i18n="edu_5_ach_1">Engineered a Smart Security Safe system from scratch,
+                                        including developing all its low-level peripheral drivers.</span>
+                                </li>
+                            </ul>
+                            <div class="timeline-badges">
+                                <span class="t-badge embedded">
+                                    <i class="fas fa-microchip"></i>
+                                    <span data-i18n="edu_5_badge_1">Embedded Dev</span>
+                                </span>
+                                <span class="t-badge cert">
+                                    <i class="fas fa-certificate"></i>
+                                    <span data-i18n="edu_badge_certified">Certified</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="skills_tag">What I Work With</span>
+                <h2 class="section-title" data-i18n="skills_title">Skills & Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-categories">
+                <!-- Programming Languages -->
+                <div class="skill-category" data-animate="fade-up">
+                    <h3 class="skill-category-title" data-i18n="skills_cat_lang">
+                        <i class="fas fa-code"></i> Programming Languages
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-tooltip="Python">
+                            <i class="devicon-python-plain colored"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="C">
+                            <i class="devicon-c-plain colored"></i>
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="C++">
+                            <i class="devicon-cplusplus-plain colored"></i>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="JavaScript">
+                            <i class="devicon-javascript-plain colored"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="SQL">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-category" data-animate="fade-up" data-delay="100">
+                    <h3 class="skill-category-title" data-i18n="skills_cat_web">
+                        <i class="fas fa-globe"></i> Web Development
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-tooltip="HTML5">
+                            <i class="devicon-html5-plain colored"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="CSS3">
+                            <i class="devicon-css3-plain colored"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="React">
+                            <i class="devicon-react-original colored"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Node.js">
+                            <i class="devicon-nodejs-plain colored"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Tailwind CSS">
+                            <i class="devicon-tailwindcss-original colored"></i>
+                            <span>Tailwind</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Bootstrap">
+                            <i class="devicon-bootstrap-plain colored"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & ML -->
+                <div class="skill-category" data-animate="fade-up" data-delay="200">
+                    <h3 class="skill-category-title" data-i18n="skills_cat_ai">
+                        <i class="fas fa-robot"></i> AI & Machine Learning
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-tooltip="Machine Learning">
+                            <i class="fas fa-brain"></i>
+                            <span>ML</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Deep Learning">
+                            <i class="fas fa-network-wired"></i>
+                            <span>Deep Learning</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="TensorFlow">
+                            <i class="devicon-tensorflow-original colored"></i>
+                            <span>TensorFlow</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="PyTorch">
+                            <i class="devicon-pytorch-original colored"></i>
+                            <span>PyTorch</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="LLM">
+                            <i class="fas fa-comments"></i>
+                            <span>LLM</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Computer Vision">
+                            <i class="fas fa-eye"></i>
+                            <span>CV</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="NLP">
+                            <i class="fas fa-language"></i>
+                            <span>NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Embedded -->
+                <div class="skill-category" data-animate="fade-up" data-delay="300">
+                    <h3 class="skill-category-title" data-i18n="skills_cat_tools">
+                        <i class="fas fa-tools"></i> Tools & Embedded
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-tooltip="Embedded Systems">
+                            <i class="fas fa-microchip"></i>
+                            <span>Embedded</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Git">
+                            <i class="devicon-git-plain colored"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="GitHub">
+                            <i class="devicon-github-original"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Docker">
+                            <i class="devicon-docker-plain colored"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="Linux">
+                            <i class="devicon-linux-plain"></i>
+                            <span>Linux</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="VS Code">
+                            <i class="devicon-vscode-plain colored"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="MongoDB">
+                            <i class="devicon-mongodb-plain colored"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item" data-tooltip="PostgreSQL">
+                            <i class="devicon-postgresql-plain colored"></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <!-- n8n بالـ SVG الرسمي -->
+                        <div class="skill-item n8n-skill" data-tooltip="n8n - Workflow Automation">
+                            <svg class="n8n-svg-icon" width="40" height="40" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect width="48" height="48" rx="12" fill="#EA4B71" />
+                                <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle"
+                                    font-family="Inter, sans-serif" font-weight="900" font-size="16" fill="white">
+                                    n8n
+                                </text>
+                            </svg>
+                            <span>n8n</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="exp_tag">Where I've Worked</span>
+                <h2 class="section-title" data-i18n="exp_title">Work Experience</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="experience-grid">
+
+                <!-- Experience 1: DEPI Instructor -->
+                <div class="exp-card" data-animate="fade-up" data-exp-id="exp1">
+                    <div class="exp-card-header">
+                        <div class="exp-card-icon">
+                            <img src="images/depi.png" alt="DEPI" loading="lazy">
+                        </div>
+                        <div class="exp-views" title="Total Views">
+                            <i class="fas fa-eye"></i>
+                            <span class="exp-view-count" id="views-exp1">0</span>
+                        </div>
+                    </div>
+                    <h3 class="exp-card-title" data-i18n="exp_1_title">Freelancing Instructor</h3>
+                    <p class="exp-card-company" data-i18n="exp_1_company">Ministry of Communications and Information
+                        Technology</p>
+                    <p class="exp-card-date" data-i18n="exp_1_date">Dec 2025 - Present</p>
+                    <p class="exp-card-brief" data-i18n="exp_1_brief">Leading the educational delivery for 5 freelance
+                        student groups within the DEPI initiative.</p>
+                    <button class="exp-card-btn" onclick="openExpModal('exp1')">
+                        <span data-i18n="exp_details">View Details</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Experience 2: Eduverse -->
+                <div class="exp-card" data-animate="fade-up" data-delay="100" data-exp-id="exp2">
+                    <div class="exp-card-header">
+                        <div class="exp-card-icon">
+                            <img src="images/eduverse.jpg" alt="Eduverse" loading="lazy">
+                        </div>
+                        <div class="exp-views" title="Total Views">
+                            <i class="fas fa-eye"></i>
+                            <span class="exp-view-count" id="views-exp2">0</span>
+                        </div>
+                    </div>
+                    <h3 class="exp-card-title" data-i18n="exp_2_title">Educational Content Developer</h3>
+                    <p class="exp-card-company" data-i18n="exp_2_company">Eduverse</p>
+                    <p class="exp-card-date" data-i18n="exp_2_date">Dec 2025 – Jan 2026</p>
+                    <p class="exp-card-brief" data-i18n="exp_2_brief">Delivered recorded programming tutorials for
+                        children, simplifying coding logic through engaging explanations.</p>
+                    <button class="exp-card-btn" onclick="openExpModal('exp2')">
+                        <span data-i18n="exp_details">View Details</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Experience 3: Brainy n Bright -->
+                <div class="exp-card" data-animate="fade-up" data-delay="200" data-exp-id="exp3">
+                    <div class="exp-card-header">
+                        <div class="exp-card-icon">
+                            <img src="images/BrainynBright.jpg" alt="Brainy n Bright" loading="lazy">
+                        </div>
+                        <div class="exp-views" title="Total Views">
+                            <i class="fas fa-eye"></i>
+                            <span class="exp-view-count" id="views-exp3">0</span>
+                        </div>
+                    </div>
+                    <h3 class="exp-card-title" data-i18n="exp_3_title">Coding & AI Instructor</h3>
+                    <p class="exp-card-company" data-i18n="exp_3_company">Brainy n Bright</p>
+                    <p class="exp-card-date" data-i18n="exp_3_date">July 2023 – Sept 2023</p>
+                    <p class="exp-card-brief" data-i18n="exp_3_brief">Taught Python programming, ML basics, Arduino and
+                        coding to young learners.</p>
+                    <button class="exp-card-btn" onclick="openExpModal('exp3')">
+                        <span data-i18n="exp_details">View Details</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Experience 4: Luminous -->
+                <div class="exp-card" data-animate="fade-up" data-delay="300" data-exp-id="exp4">
+                    <div class="exp-card-header">
+                        <div class="exp-card-icon">
+                            <img src="images/mans.jpg" alt="Luminous" loading="lazy">
+                        </div>
+                        <div class="exp-views" title="Total Views">
+                            <i class="fas fa-eye"></i>
+                            <span class="exp-view-count" id="views-exp4">0</span>
+                        </div>
+                    </div>
+                    <h3 class="exp-card-title" data-i18n="exp_4_title">Software Head</h3>
+                    <p class="exp-card-company" data-i18n="exp_4_company">Luminous (MU Student Activity)</p>
+                    <p class="exp-card-date" data-i18n="exp_4_date">2023 - 2024</p>
+                    <p class="exp-card-brief" data-i18n="exp_4_brief">Leading the Software Committee (+80 students) and
+                        managing 3 technical sub-teams.</p>
+                    <button class="exp-card-btn" onclick="openExpModal('exp4')">
+                        <span data-i18n="exp_details">View Details</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE MODAL ========== -->
+    <div class="exp-modal-overlay" id="expModalOverlay">
+        <div class="exp-modal" id="experienceDetailModal">
+            <button class="exp-modal-close" id="closeExpModal" aria-label="Close" onclick="closeExpModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="exp-modal-image">
+                <img src="" alt="" id="expModalImg">
+            </div>
+            <div class="exp-modal-body">
+                <div class="exp-modal-meta">
+                    <h3 class="exp-modal-title" id="expModalTitle"></h3>
+                    <p class="exp-modal-company" id="expModalCompany"></p>
+                    <span class="exp-modal-date" id="expModalDate"></span>
+                </div>
+                <ul class="exp-modal-details" id="expModalDetails"></ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="svc-modal-overlay" id="svcModalOverlay">
+        <div class="svc-modal" id="serviceDetailModal">
+            <button class="svc-modal-close" id="closeSvcModal" aria-label="Close" onclick="closeSvcModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="svc-modal-grid">
+                <div class="svc-modal-content">
+                    <div class="svc-modal-icon" id="svcModalIcon"></div>
+                    <h3 class="svc-modal-title" id="svcModalTitle"></h3>
+                    <p class="svc-modal-tagline" id="svcModalTagline"></p>
+                    <ul class="svc-modal-points" id="svcModalPoints"></ul>
+                    <div class="svc-modal-gift">
+                        <i class="fas fa-gift"></i>
+                        <span id="svcModalGiftText"></span>
+                    </div>
+                    <button class="btn btn-primary svc-modal-order" onclick="orderServiceFromModal()">
+                        <span data-i18n="svc_order_now">Order This Service</span>
+                    </button>
+                </div>
+                <div class="svc-modal-image">
+                    <img src="" alt="" id="svcModalImg">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== SERVICES ========== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="services_tag">What I Offer</span>
+                <h2 class="section-title" data-i18n="services_title">Offered Services</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Teaching -->
+                <div class="service-card" data-animate="fade-up" onclick="openSvcModal('svc1')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_1_title">Teaching & Tutoring</h3>
+                    <p class="service-desc" data-i18n="svc_1_desc">Professional teaching sessions in programming, AI,
+                        and software development fundamentals.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc1">0</span>
+                    </div>
+                </div>
+
+                <!-- Service 2: Landing Page -->
+                <div class="service-card" data-animate="fade-up" data-delay="100" onclick="openSvcModal('svc2')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_2_title">Landing Pages</h3>
+                    <p class="service-desc" data-i18n="svc_2_desc">High-converting, responsive landing pages with modern
+                        design and smooth animations.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc2">0</span>
+                    </div>
+                </div>
+
+                <!-- Service 3: Portfolio -->
+                <div class="service-card" data-animate="fade-up" data-delay="200" onclick="openSvcModal('svc3')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_3_title">Portfolio Websites</h3>
+                    <p class="service-desc" data-i18n="svc_3_desc">Professional portfolio websites that showcase your
+                        work and make a lasting impression.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc3">0</span>
+                    </div>
+                </div>
+
+                <!-- Service 4: ML -->
+                <div class="service-card" data-animate="fade-up" data-delay="300" onclick="openSvcModal('svc4')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_4_title">Machine Learning</h3>
+                    <p class="service-desc" data-i18n="svc_4_desc">Custom ML models for prediction, classification, and
+                        data-driven decision making.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc4">0</span>
+                    </div>
+                </div>
+
+                <!-- Service 5: RAG -->
+                <div class="service-card" data-animate="fade-up" data-delay="400" onclick="openSvcModal('svc5')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_5_title">RAG Systems</h3>
+                    <p class="service-desc" data-i18n="svc_5_desc">Retrieval-Augmented Generation systems for
+                        intelligent document processing and Q&A.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc5">0</span>
+                    </div>
+                </div>
+
+                <!-- Service 6: AI Automation -->
+                <div class="service-card" data-animate="fade-up" data-delay="500" onclick="openSvcModal('svc6')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_6_title">AI Automation</h3>
+                    <p class="service-desc" data-i18n="svc_6_desc">Intelligent automation systems that streamline
+                        workflows and boost productivity.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc6">0</span>
+                    </div>
+                </div>
+
+                <!-- Service 7: L&D -->
+                <div class="service-card" data-animate="fade-up" data-delay="600" onclick="openSvcModal('svc7')"
+                    style="cursor: pointer;">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="svc_7_title">Learning & Development</h3>
+                    <p class="service-desc" data-i18n="svc_7_desc">Comprehensive learning programs and development
+                        resources for tech education.</p>
+                    <div class="service-hover-line"></div>
+                    <div class="svc-views">
+                        👁 <span id="views-svc7">0</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="proj_tag">My Recent Work</span>
+                <h2 class="section-title" data-i18n="proj_title">Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-animate="fade-up" data-modal="proj1">
+                    <div class="project-thumbnail">
+                        <img src="images\landing_page.jpg" alt="Project 1" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" title="View Details">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                            <a href="https://usuf-gomaa.github.io/service-page/" class="project-link-btn"
+                                title="Live Demo" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title" data-i18n="proj_1_title">Landing Page</h3>
+                        <p class="project-category" data-i18n="proj_1_cat">Islamic Book Store</p>
+                        <div class="project-techs">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-animate="fade-up" data-delay="100" data-modal="proj2">
+                    <div class="project-thumbnail">
+                        <img src="images\aqua.jpg" alt="Project 2" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" title="View Details">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                            <a href="https://usuf-gomaa.github.io/Lumora/" class="project-link-btn" title="Live Demo"
+                                target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title" data-i18n="proj_2_title">Smart Aquaponic System</h3>
+                        <p class="project-category" data-i18n="proj_2_cat">AI & IOT & web</p>
+                        <p>user: <span style="color: #00ff00;">lumora.mans@gmail.com</span></p>
+                        <p>pass: <span style="color: #00ff00;">1234</span></p>
+                        <div class="project-techs">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Python</span>
+                            <span>Arduino</span>
+                            <span>NLP</span>
+                            <span>RAG</span>
+                            <span>N8N</span>
+                            <span>AI</span>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-animate="fade-up" data-delay="200" data-modal="proj3">
+                    <div class="project-thumbnail">
+                        <img src="images/cv_projectr.webp" alt="Project 3" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" title="View Details">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                            <a href="http://github.com/Usuf-Gomaa/Huawei-NTI-Scholarship-" class="project-link-btn"
+                                title="Live Demo" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title" data-i18n="proj_3_title">Hand Gesture Recognition System </h3>
+                        <p class="project-category" data-i18n="proj_3_cat">AI [CV & DL]</p>
+                        <div class="project-techs">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>Keras</span>
+                            <span>OpenCV</span>
+                            <span>MediaPipe</span>
+                            <span>Scikit-learn</span>
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Seaborn</span>
+                            <span>Jupyter Notebook</span>
+                            <span>Google Colab</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-animate="fade-up" data-delay="300" data-modal="proj4">
+                    <div class="project-thumbnail">
+                        <img src="images/Rag_project.webp" alt="Project 4" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="project-view-btn" title="View Details">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                            <a href="https://github.com/Usuf-Gomaa/mini-rag-sys" class="project-link-btn"
+                                title="Live Demo" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title" data-i18n="proj_4_title">RAG SYS for aquaponic System</h3>
+                        <p class="project-category" data-i18n="proj_4_cat">AI[NLP]</p>
+                        <div class="project-techs">
+                            <span>Python</span>
+                            <span>RAG</span>
+                            <span>AI</span>
+                            <span>NLP</span>
+                            <span>Fast API</span>
+                            <span>GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS ========== -->
+    <section class="section achievements" id="achievements">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="ach_tag">Milestones</span>
+                <h2 class="section-title" data-i18n="ach_title">Achievements</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="achievements-grid">
+                <!-- Achievement 1 -->
+                <div class="ach-card" data-animate="fade-up" onclick="openAchModal('ach1')" style="cursor: pointer;">
+                    <div class="ach-thumbnail">
+                        <img src="images/final_YLF.jpg" alt="Achievement 1">
+                    </div>
+                    <div class="ach-info">
+                        <h3 class="ach-title" data-i18n="ach_1_title">Third place in YLF Finals</h3>
+                        <p class="ach-desc" data-i18n="ach_1_desc">Honored to present our ROV project to the Minister
+                            during the YLF Competition finals. We focused on solving complex industrial challenges
+                            through innovative engineering, and I’m proud to announce we secured 2nd Place nationwide!
+                        </p>
+                        <span class="ach-date" data-i18n="ach_1_date">09-2024</span>
+                    </div>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="ach-card" data-animate="fade-up" data-delay="100" onclick="openAchModal('ach2')"
+                    style="cursor: pointer;">
+                    <div class="ach-thumbnail">
+                        <img src="images/WhatsApp Image 2026-01-22 at 5.30.27 AM.jpeg" alt="Achievement 2">
+                    </div>
+                    <div class="ach-info">
+                        <h3 class="ach-title" data-i18n="ach_2_title">Finals Rally</h3>
+                        <p class="ach-desc" data-i18n="ach_2_desc">Thrilled to be a National Finalist in the RALLY
+                            Entrepreneurship Competition, ranking among the Top 15 projects across Egypt. Our Smart
+                            Aquaponic System was also recognized as one of the Top 6 projects in our governorate,
+                            showcasing a scalable fusion of IoT, AI, and sustainable agriculture.</p>
+                        <span class="ach-date" data-i18n="ach_2_date">01-2026</span>
+                    </div>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="ach-card" data-animate="fade-up" data-delay="200" onclick="openAchModal('ach3')"
+                    style="cursor: pointer;">
+                    <div class="ach-thumbnail">
+                        <img src="images/486716226_959861569679187_3377882817980617867_n.jpg" alt="Achievement 3">
+                    </div>
+                    <div class="ach-info">
+                        <h3 class="ach-title" data-i18n="ach_3_title">Team Leader Luminous</h3>
+                        <p class="ach-desc" data-i18n="ach_3_desc">Promoted to Team Leader of Luminous following a
+                            successful tenure as Software Head. Over one year, I directed a full-scale restructuring,
+                            managed 80+ members, and launched new committees. I oversaw all strategic operations,
+                            including recruitment, external technical training coordination, and organizing public
+                            exhibition booths.</p>
+                        <span class="ach-date" data-i18n="ach_3_date">10-2025</span>
+                    </div>
+                </div>
+
+                <!-- Achievement 4 -->
+                <div class="ach-card" data-animate="fade-up" data-delay="300" onclick="openAchModal('ach4')"
+                    style="cursor: pointer;">
+                    <div class="ach-thumbnail">
+                        <img src="images/1726664813248.jpg" alt="Achievement 4">
+                    </div>
+                    <div class="ach-info">
+                        <h3 class="ach-title" data-i18n="ach_4_title">Best Hardware Circuit IEEE</h3>
+                        <p class="ach-desc" data-i18n="ach_4_desc">Awarded 'Best Hardware Circuit' at the IEEE FFC
+                            Robotics Competition (Zagazig University). This recognition was achieved for designing a
+                            high-performance circuit and ensuring seamless software-hardware integration, optimizing the
+                            robot's real-time response and system reliability.</p>
+                        <span class="ach-date" data-i18n="ach_4_date">04-2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="test_tag">What People Say</span>
+                <h2 class="section-title" data-i18n="test_title">Testimonials</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="testimonials-slider" data-animate="fade-up">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card" style="background-image: url('images/555.jpg');">
+                        <div class="test-hover-overlay">
+                            <h4 data-i18n="test_1_author">ALi</h4>
+                            <p data-i18n="test_1_role">IOT Project Freelance</p>
+                            <a href="https://khamsat.com/user/u_gomaa/reviews/1105498" target="_blank" class="test-link"
+                                title="View Review Source">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card" style="background-image: url('images/kero.jpg');">
+                        <div class="test-hover-overlay">
+                            <h4 data-i18n="test_2_author">Kirellos Emad Samir</h4>
+                            <p data-i18n="test_2_role">EX embedded engineer</p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card"
+                        style="background-image: url('images/WhatsApp Image 2026-03-31 at 12.39.28 PM.jpeg');">
+                        <div class="test-hover-overlay">
+                            <h4 data-i18n="test_3_author">End Freelance Track</h4>
+                            <p data-i18n="test_3_role">All Fedbacks + comments</p>
+                            <a href="https://www.linkedin.com/posts/yousef-gomaa-software-engineer_freelancing-freelancelife-freelancers-activity-7445526789097144320-_KtX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDVhWkBePnRAEscgeJH3msnGUrOb5gQSlk"
+                                target="_blank" class="test-link" title="View Review Source">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card" style="background-image: url('images/1769137184173.jpg');">
+                        <div class="test-hover-overlay">
+                            <h4 data-i18n="test_4_author">DR.Amal</h4>
+                            <p data-i18n="test_4_role">Doctor at Imam Mohammed Bin Saud University</p>
+                            <a href="https://www.linkedin.com/posts/yousef-gomaa-software-engineer_freelance-quality-workethic-activity-7422549261650817024-mHV6?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDVhWkBePnRAEscgeJH3msnGUrOb5gQSlk"
+                                target="_blank" class="test-link" title="View Review Source">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 5 -->
+                    <div class="testimonial-card" style="background-image: url('images/1761433634725.jpg');">
+                        <div class="test-hover-overlay">
+                            <h4 data-i18n="test_5_author">DR.AYA</h4>
+                            <p data-i18n="test_5_role">Instructor at DEPI</p>
+                            <a href="https://www.linkedin.com/posts/yousef-gomaa-software-engineer_%D9%88%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%A1-%D8%B1%D8%B2%D9%82%D9%83%D9%85-%D9%88%D9%85%D8%A7-%D8%AA%D9%88%D8%B9%D8%AF%D9%88%D9%86-activity-7395890910917545984-IABF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDVhWkBePnRAEscgeJH3msnGUrOb5gQSlk"
+                                target="_blank" class="test-link" title="View Review Source">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 6 -->
+                    <div class="testimonial-card" style="background-image: url('images\\Coding instructor.jpeg');">
+                        <div class="test-hover-overlay">
+                            <h4 data-i18n="test_6_author">Tech Workshop in C</h4>
+                            <p data-i18n="test_6_role">Coding instructor</p>
+                            <a href="https://www.linkedin.com/posts/yousef-gomaa-software-engineer_cprogramming-instructor-teamwork-activity-7189295352494125057-9wti?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDVhWkBePnRAEscgeJH3msnGUrOb5gQSlk"
+                                target="_blank" class="test-link" title="View Review Source">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials-controls">
+                <button class="test-btn test-prev" id="testPrev" aria-label="Previous">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="test-dots" id="testDots"></div>
+                <button class="test-btn test-next" id="testNext" aria-label="Next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT / CTA ========== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag" data-i18n="contact_tag">Get In Touch</span>
+                <h2 class="section-title" data-i18n="contact_title">Let's Work Together</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <h3 data-i18n="contact_info_title">Let's talk about your project</h3>
+                    <p data-i18n="contact_info_desc">Feel free to reach out. I'm always open to discussing new projects,
+                        creative ideas, or opportunities to be part of your vision.</p>
+
+                    <div class="contact-methods">
+                        <a href="mailto:usuf.gomaa@gmail.com" class="contact-method">
+                            <div class="contact-method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 data-i18n="contact_email">Email</h4>
+                                <span>usuf.gomaa@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/201030063420" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-method-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <span>+20 103 006 3420</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/yousef-gomaa-software-engineer/" class="contact-method"
+                            target="_blank" rel="noopener">
+                            <div class="contact-method-icon linkedin">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <span>Usuf Gomaa</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Usuf-Gomaa" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-method-icon github">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <span>usufgomaa</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" data-animate="fade-left">
+                    <div class="form-group">
+                        <input type="text" id="formName" name="name" required autocomplete="name">
+                        <label for="formName" data-i18n="form_name">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" name="email" required autocomplete="email">
+                        <label for="formEmail" data-i18n="form_email">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="formSubject" name="subject" required>
+                        <label for="formSubject" data-i18n="form_subject">Subject</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" name="message" rows="5" required></textarea>
+                        <label for="formMessage" data-i18n="form_message">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                        <span data-i18n="form_send">Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                        <div class="btn-loader"></div>
+                    </button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-verse" data-animate="fade-up">
+                <div class="verse-decoration">
+                    <span class="verse-star">✦</span>
+                    <span class="verse-line"></span>
+                    <span class="verse-star">✦</span>
+                </div>
+                <p class="verse-arabic">
+                    ﴿ وَقُلِ اعْمَلُوا فَسَيَرَى اللَّهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ ﴾
+                </p>
+                <p class="verse-ref">سورة التوبة - آية 105</p>
+                <div class="verse-decoration">
+                    <span class="verse-star">✦</span>
+                    <span class="verse-line"></span>
+                    <span class="verse-star">✦</span>
+                </div>
+            </div>
+
+            <div class="footer-social">
+
+                <a href="https://github.com/Usuf-Gomaa" class="social-link" aria-label="GitHub" target="_blank"
+                    rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/yousef-gomaa-software-engineer/" class="social-link"
+                    aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/201030063420" class="social-link" aria-label="WhatsApp" target="_blank"
+                    rel="noopener"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Usuf Gomaa. <span data-i18n="footer_rights">All rights
+                        reserved.</span></p>
+                <p class="footer-made">
+                    <!-- <span data-i18n="footer_made">Made with</span> <i class="fas fa-heart"></i> <span data-i18n="footer_and">and</span> <i class="fas fa-mug-hot"></i> -->
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== MODALS ========== -->
+    <!-- Experience Modal -->
+    <div class="modal" id="expModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <img src="" alt="" class="modal-img" id="modalExpImg">
+                <div>
+                    <h3 id="modalExpTitle"></h3>
+                    <p id="modalExpCompany"></p>
+                    <span id="modalExpDate"></span>
+                </div>
+            </div>
+            <div class="modal-body" id="modalExpBody">
+                <!-- Dynamic content -->
+            </div>
+            <div class="modal-links" id="modalExpLinks">
+                <!-- Dynamic links -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header" style="flex-direction: column; text-align: center;">
+                <img src="" alt="Project Image" class="modal-img" id="modalProjImg"
+                    style="width: 100%; height: auto; max-height: 400px; object-fit: contain; margin-bottom: 20px;">
+                <h3 id="modalProjTitle" style="font-size: 1.5rem;"></h3>
+                <p id="modalProjCat" style="color: var(--accent-primary); font-weight: 600;"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== ACHIEVEMENTS MODAL ========== -->
+    <div class="exp-modal-overlay" id="achModalOverlay">
+        <div class="exp-modal" id="achvModal">
+            <button class="exp-modal-close" onclick="closeAchModal()" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="ach-modal-slider">
+                <img src="" alt="" id="achModalImg">
+                <button class="ach-slider-btn ach-prev" onclick="prevAchImg()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="ach-slider-btn ach-next" onclick="nextAchImg()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="exp-modal-body">
+                <div class="exp-modal-meta">
+                    <h3 class="exp-modal-title" id="achModalTitle"></h3>
+                    <span class="exp-modal-date" id="achModalDate"
+                        style="display:inline-block; margin-bottom:10px; color:var(--text-tertiary);"></span>
+                    <p class="exp-modal-company" id="achModalDesc"
+                        style="color:var(--text-secondary); line-height:1.7;"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="script.js"></script>
+</body>
+
+</html>
